@@ -1,0 +1,4 @@
+patient_id,department,visit_date
+P001,Emergency,2026-11-02
+P002,Cardiology,2026-11-03
+P003,Emergency,2026-11-05
